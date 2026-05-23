@@ -1,4 +1,3 @@
-import "dotenv/config";
 import { defineConfig } from "drizzle-kit";
 
 console.log("DB URL:", process.env.POSTGRESQL_URL);
